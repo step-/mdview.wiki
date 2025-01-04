@@ -55,6 +55,7 @@ EXTENSIONS
 
 MISCELLANEOUS
 --dump-css=N       Output CSS style-sheet N and exit.
+--lint             Enable the linter.
 --version          Print version and license information and exit.
 
 ENVIRONMENT

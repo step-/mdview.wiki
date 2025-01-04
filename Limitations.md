@@ -33,14 +33,25 @@ Conflated:
 
 ## Lists and block quotes
 
-The Viewer's implementation of lists within block quotes and viceversa is far from being complete.
-Specifically, text is styled correctly but the indentation of each block can be wrong.
+The indentation of lists within block quote, and block quote within list, is often wrong.
 
-## See also
+## Tables
 
-* [Table rendering limitations]
+Mdview does not apply auto-code spans inside table cells.
+
+Mdview does not recognize pipes (`|`) inside code marks as cell boundaries. Arguably, this is a good thing; however [cmark-gfm] does the opposite.
+
+Columns may be misaligned if:
+
+  * Some cells include wide characters, such as East Asian characters or larger emojis.
+
+  * Images (Mdview cannot compute image width in characters).
+
+  * ANSI or TTY escape codes (Mdview cannot compute column width in **visible** characters).
+
+See also [Table rendering limitations].
 
 ## 
 
 [Table rendering limitations]: <http://github.com/step-/mdview/wiki/Extensions#table-rendering-limitations>
-
+[cmark-gfm]: <https://github.com/github/cmark-gfm/releases/tag/0.29.0.gfm.13>

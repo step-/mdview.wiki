@@ -118,7 +118,7 @@ Mdview does not manage heading-text collisions.
 If two headings share the same display text, all reference links to that text will direct to the first matching heading in the document.
 
 To mitigate the effects of [issues 276]&nbsp;[and 277], anchors are not created for headings containing an odd number of asterisk, underscore, or tilde characters.
-As a result, these headings cannot be jumped to, and they appear as plain text in the Table of Contents.
+As a result, these headings cannot be jumped to, and they appear as plain text in the [Table of Contents].
 Anchors are also not created if the heading includes an occurrence of the following characters: `[`, `<`, `>`, `]`, `\` and `&`.
 
 ## Auto-language files
@@ -278,7 +278,9 @@ It outputs fixed-width characters for proper column alignment; therefore it auto
 Additionally, text within table cells does not wrap; thus, a single cell with long text can make the entire column excessively wide, pushing other columns out of view.
 While images can be inserted into tables, they cannot be scaled automatically, resulting in oversized images enlarging their respective cells.
 
-## Table of contents
+See also [Limitations: Tables].
+
+## Table of Contents
 
 This extension is available for the Viewer and for HTML output.
 It is disabled by default. Use the command-line option `--toc-level=N` to enable it.
@@ -288,6 +290,7 @@ When [auto-heading links] are enabled, mdview can generate a Table of Contents (
 Clicking a ToC entry jumps to the corresponding heading.
 The ToC body replaces the first occurrence of the string `<!-- [toc] -->` in the Markdown document.
 If the string cannot be found, the ToC is placed at the top of the document.
+The Viewer saves the Markdown text corresponding to the generated ToC to the [Backing file].
 
 ## XML page metadata
 
@@ -315,6 +318,9 @@ Refer to the [XML metadata] page.
 [auto-heading links]: <http://github.com/step-/mdview/wiki/Extensions#auto-heading-links>
 [auto-language files]: <http://github.com/step-/mdview/wiki/Extensions#auto-language-files>
 [Strike-through Text specification]: <https://github.com/mity/md4c/blob/master/test/spec-strikethrough.txt>
+[Table of Contents]: <http://github.com/step-/mdview/wiki/Extensions#table-of-contents>
+[Backing file]: <http://github.com/step-/mdview/wiki/Viewer#the-backing-file>
 [Tables specification]: <https://github.com/mity/md4c/blob/master/test/spec-tables.txt>
 [Unix she-bang]: <https://en.wikipedia.org/wiki/Shebang_(Unix)>
 [XML metadata]: <https://github.com/step-/mdview/wiki/XML-metadata>
+[Limitations: Tables]: <http://github.com/step-/mdview/wiki/Limitations#tables>
