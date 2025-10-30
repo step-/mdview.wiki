@@ -33,6 +33,37 @@ Mdview implements work-arounds to mitigate the effect of those issues.
     punctuation its ToC entry is rendered a plain text. The start and
     end of the heading are considered as space/punctuation.
 
+## List Item Margin Alignment
+
+Markdown:
+```
+- a
+  - b
+
+1000. c
+```
+
+- a
+  - b
+
+1000. c
+
+While any decent web browser will align `a` and `c` vertically, `mdview` cannot.
+However, for the more common case of ordered lists starting at 1 and containing up to 9 items, vertical alignment is maintained:
+
+Markdown:
+```
+- a
+  - b
+
+1. c
+```
+
+- a
+  - b
+
+1. c
+
 ## 
 
 [md4c276]: <http://github.com/mity/issues/276>
